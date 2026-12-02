@@ -12,5 +12,4 @@ if (r % 7 != 0) {
 const luas = pi * r * r;
 const keliling = 2 * pi * r;
 
-console.log(luas);
-console.log(keliling);
+console.log(luas, keliling);
