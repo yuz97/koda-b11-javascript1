@@ -1,6 +1,5 @@
 let r = 7;
-let pi;
-let res;
+let pi = 0;
 
 //hitung luas
 if (r % 7 != 0) {
