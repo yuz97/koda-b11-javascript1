@@ -1,25 +1,19 @@
-function hitungLuas(r) {
-  let res;
-  if (r % 7 != 0) {
-    res = 3.14 * r * r;
-  } else {
-    res = (22 / 7) * r * r;
-  }
-  return res;
+let r = 0;
+const phi1Luas = 3.14;
+const phi2Luas = 22 / 7;
+const phi1Keliling = 2 * 3.14;
+const phi2Keliling = 2 * (22 / 7);
+
+//hitung luas
+if (r % 7 != 0) {
+  phi1Luas * r;
+} else {
+  phi2Luas * r;
 }
 
-function hitungKeliling(r) {
-  let res;
-  if (r % 7 != 0) {
-    res = 2 * 3.14 * r;
-  } else {
-    res = ((2 * 22) / 7) * r;
-  }
-  return res;
+//hitung keliling
+if (r % 7 != 0) {
+  phi1Keliling * r;
+} else {
+  phi2Keliling * r;
 }
-
-console.log(hitungLuas(7));
-console.log(hitungLuas(5));
-
-console.log(hitungKeliling(7));
-console.log(hitungKeliling(5));
