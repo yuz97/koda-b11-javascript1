@@ -34,19 +34,16 @@
 // console.log(luas, keliling);
 
 function hitungLuasKel(r) {
+  let pi = 0;
   if (r % 7 == 0) {
-    const pi = 22 / 7;
-    return {
-      luas: pi * r * r,
-      keliling: 2 * pi * r,
-    };
+    pi = 22 / 7;
   } else {
-    const pi = 3.14;
-    return {
-      luas: pi * r * r,
-      keliling: 2 * pi * r,
-    };
+    pi = 3.14;
   }
+
+  const luas = pi * r * r;
+  const kel = 2 * pi * r;
+  return { luas, kel };
 }
 
 console.log(hitungLuasKel(7));
