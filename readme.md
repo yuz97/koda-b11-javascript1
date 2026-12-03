@@ -63,7 +63,6 @@ selectPi: function (r) {
 
 ```javascript
 hitungLuasKel: function () {
-    hitungLuas.selectPi();
     this.luas = this.pi * this.r * this.r;
     this.keliling = 2 * this.pi * this.r;
     return { luas: this.luas, kel: this.keliling };
