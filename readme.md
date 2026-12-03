@@ -35,11 +35,11 @@ HASIL-->FINISH
 ## Method
 
 1. buat dahulu sebuah object **hitungLuas** = {}
-2. dalam object definisikan r sebagai number misal 7,pi defenisikan dalam 0,luas definiskan dalam 0,keliling dalam nilai 0 sebagai nilai awal
+2. dalam object definisikan r sebagai number isi 0 ,pi defenisikan dalam 0,luas definiskan dalam 0,keliling dalam nilai 0 sebagai nilai awal
 
 ```javascript
 const hitungLuas = {
-  r: 7,
+  r: 0,
   pi: 0,
   luas: 0,
   keliling: 0,
@@ -49,23 +49,25 @@ const hitungLuas = {
 3. buat method dengan nama **selectPi** utk menetukan nilai Phi yang akan dipakai bernilai **22/7** atau **3.14** jika nilai **r** nanti habis dibagi dengan 7. **return this.pi** agar nilai yg sudah diassign tersimpan
 
 ```javascript
-selectPi: function (r) {
-    if (r % 7 === 0) {
+selectPi: function () {
+    if (this.r % 7 == 0) {
       this.pi = 22 / 7;
     } else {
       this.pi = 3.14;
     }
     return this.pi;
-  }
+  },
 ```
 
 4. buat method baru utk hitung luas dan keliling
 
 ```javascript
-hitungLuasKel: function () {
-    this.luas = this.pi * this.r * this.r;
-    this.keliling = 2 * this.pi * this.r;
-    return { luas: this.luas, kel: this.keliling };
+ countWidthCircum: function () {
+    // countWidthandCirc.selectPi(); // same value
+    this.selectPi(); //same value
+    this.width = this.pi * this.r * this.r;
+    this.circum = 2 * this.pi * this.r;
+    return { width: this.width, circum: this.circum };
   },
 
 ```
@@ -73,9 +75,9 @@ hitungLuasKel: function () {
 5. langkah utk menghitung luas dan keliling dengan memanggil method selectPi diisikan paramater didalamnya **hitungLuasKel** dengan mendefine kedalam **res** dan panggil **console.log(res)** buat memanggil
 
 ```javascript
-hitungLuas.r = 7;
-hitungLuas.selectPi();
-const res = hitungLuas.hitungLuasKel();
+countWidthandCirc.r = 8;
+// countWidthandCirc.r = 7;
+const res = countWidthandCirc.countWidthCircum();
 
 console.log(res);
 ```
