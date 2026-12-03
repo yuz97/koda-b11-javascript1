@@ -33,18 +33,40 @@
 // const keliling = hitungKeliling(7);
 // console.log(luas, keliling);
 
-let pi = 0;
-let r = 7;
-function selectPi(r) {
-  return r % 7 == 0 ? 22 / 7 : 3.14;
-}
+// let pi = 0;
+// let r = 7;
+// function selectPi(r) {
+//   return r % 7 == 0 ? 22 / 7 : 3.14;
+// }
 
-function widthCircum(pi, r) {
-  let width = pi * r * r;
-  let circum = 2 * pi * r;
-  return { width, circum };
-}
+// function widthCircum(pi, r) {
+//   let width = pi * r * r;
+//   let circum = 2 * pi * r;
+//   return { width, circum };
+// }
 
-pi = selectPi(r);
-res = widthCircum(pi, r);
-console.log("luas: " + res.width, "lingkaran: " + res.circum);
+// pi = selectPi(r);
+// res = widthCircum(pi, r);
+// console.log("luas: " + res.width, "lingkaran: " + res.circum);
+
+//membuat object dan method utk menghitung luas dan keliling lingkaran
+//jelaskan cara kerjanya didalam readme.md
+
+const hitungLuas = {
+  r: 7,
+  pi: 0,
+  luas: 0,
+  keliling: 0,
+  selectPi: function () {
+    return this.r % 7 == 0 ? 22 / 7 : 3.14;
+  },
+  hitungLuasKel: function () {
+    this.pi = this.selectPi();
+    this.luas = this.pi * this.r * this.r;
+    this.keliling = 2 * this.pi * this.r;
+    return { luas: this.luas, keliling: this.keliling };
+  },
+};
+
+const res = hitungLuas.hitungLuasKel();
+console.log(res);

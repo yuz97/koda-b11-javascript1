@@ -31,3 +31,44 @@ HASIL-->FINISH
 
 
 ```
+
+## Method
+
+1. buat dahulu sebuah object **hitungLuas** = {}
+2. dalam object definisikan r sebagai number misal 7,pi defenisikan dalam 0,luas definiskan dalam 0,keliling dalam nilai 0 sebagai nilai awal
+
+```javascript
+const hitungLuas = {
+  r: 7,
+  pi: 0,
+  luas: 0,
+  keliling: 0,
+};
+```
+
+3. buat method dengan nama **selectPi** utk menetukan nilai Phi yang akan dipakai bernilai **22/7** atau **3.14** jika nilai **r** nanti habis dibagi dengan 7 .disini saya buat menjadi _ternary_
+
+```javascript
+selectPi:function(){
+    return this.r % 7  == 0 ? 22/7  : 3.14
+}
+```
+
+4. buat method baru utk hitung luas dan keliling
+
+```javascript
+hitungLuasKel: function () {
+    this.pi = this.selectPi();
+    this.luas = this.pi * this.r * this.r;
+    this.keliling = 2 * this.pi * this.r;
+    return { luas: this.luas, keliling: this.keliling };
+  },
+
+```
+
+5. langkah utk menghitung luas dan keliling dengan memanggil method **hitungLuasKel** dengan mendefine kedalam **res**
+
+```javascript
+const res = hitungLuas.hitungLuasKel();
+console.log(res);
+```
