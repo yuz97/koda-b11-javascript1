@@ -96,7 +96,7 @@ function countWidthandCirc(r, callback) {
   console.log(callback(pi, r));
 }
 
-function countWith(pi, r) {
+function countWidth(pi, r) {
   return pi * r * r;
 }
 
@@ -104,5 +104,6 @@ function countCircum(pi, r) {
   return 2 * pi * r;
 }
 
-countWidthandCirc(7, countWith);
+countWidthandCirc(7, countWidth);
 countWidthandCirc(7, countCircum);
+countWidthandCirc(8, countCircum);
