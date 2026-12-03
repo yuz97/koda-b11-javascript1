@@ -46,7 +46,7 @@ const hitungLuas = {
 };
 ```
 
-3. buat method dengan nama **selectPi** utk menetukan nilai Phi yang akan dipakai bernilai **22/7** atau **3.14** jika nilai **r** nanti habis dibagi dengan 7 .disini saya buat menjadi _ternary_
+3. buat method dengan nama **selectPi** utk menetukan nilai Phi yang akan dipakai bernilai **22/7** atau **3.14** jika nilai **r** nanti habis dibagi dengan 7. **return this.pi** agar nilai yg sudah diassign tersimpan
 
 ```javascript
 selectPi: function (r) {
@@ -71,7 +71,7 @@ hitungLuasKel: function (r) {
 
 ```
 
-5. angkah utk menghitung luas dan keliling dengan memanggil method selectPi diisikan paramater didalamnya **hitungLuasKel** dengan mendefine kedalam **res** dan panggil **console.log(res)** buat memanggil
+5. langkah utk menghitung luas dan keliling dengan memanggil method selectPi diisikan paramater didalamnya **hitungLuasKel** dengan mendefine kedalam **res** dan panggil **console.log(res)** buat memanggil
 
 ```javascript
 const pi = hitungLuas.selectPi(7);
