@@ -73,16 +73,16 @@ const countWidthandCirc = {
     return this.pi;
   },
   countWidthCircum: function () {
-    // countWidthandCirc.selectPi(); // same value
-    this.selectPi(); //same value
+    // countWidthandCirc.selectPi();
+    this.selectPi();
     this.width = this.pi * this.r * this.r;
     this.circum = 2 * this.pi * this.r;
     return { width: this.width, circum: this.circum };
   },
 };
 
-countWidthandCirc.r = 8;
-// countWidthandCirc.r = 7;
+// countWidthandCirc.r = 8;
+countWidthandCirc.r = 7;
 const res = countWidthandCirc.countWidthCircum();
 
 console.log(res);
