@@ -36,7 +36,14 @@
 // let pi = 0;
 // let r = 7;
 // function selectPi(r) {
-//   return r % 7 == 0 ? 22 / 7 : 3.14;
+//
+// if (r % 7 == 0) {
+//   pi = 22 / 7;
+// } else {
+//   pi = 3.14;
+// }
+// return pi;
+
 // }
 
 // function widthCircum(pi, r) {
@@ -53,20 +60,26 @@
 //jelaskan cara kerjanya didalam readme.md
 
 const hitungLuas = {
-  r: 7,
+  r: 0,
   pi: 0,
   luas: 0,
   keliling: 0,
-  selectPi: function () {
-    return this.r % 7 == 0 ? 22 / 7 : 3.14;
+  selectPi: function (r) {
+    if (r % 7 === 0) {
+      this.pi = 22 / 7;
+    } else {
+      this.pi = 3.14;
+    }
+    return this.pi;
   },
-  hitungLuasKel: function () {
-    this.pi = this.selectPi();
+  hitungLuasKel: function (r) {
+    this.pi = this.selectPi(r);
     this.luas = this.pi * this.r * this.r;
     this.keliling = 2 * this.pi * this.r;
     return { luas: this.luas, keliling: this.keliling };
   },
 };
 
-const res = hitungLuas.hitungLuasKel();
-console.log(res);
+const pi = hitungLuas.selectPi(7);
+const res = hitungLuas.hitungLuasKel(pi);
+console.log(pi);
