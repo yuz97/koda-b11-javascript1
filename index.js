@@ -59,11 +59,11 @@
 //membuat object dan method utk menghitung luas dan keliling lingkaran
 //jelaskan cara kerjanya didalam readme.md
 
-const hitungLuas = {
+const countWidthandCirc = {
   r: 0,
   pi: 0,
-  luas: 0,
-  keliling: 0,
+  width: 0,
+  circum: 0,
   selectPi: function () {
     if (this.r % 7 == 0) {
       this.pi = 22 / 7;
@@ -72,15 +72,17 @@ const hitungLuas = {
     }
     return this.pi;
   },
-  hitungLuasKel: function () {
-    this.luas = this.pi * this.r * this.r;
-    this.keliling = 2 * this.pi * this.r;
-    return { luas: this.luas, kel: this.keliling };
+  countWidthCircum: function () {
+    // countWidthandCirc.selectPi(); // same value
+    this.selectPi(); //same value
+    this.width = this.pi * this.r * this.r;
+    this.circum = 2 * this.pi * this.r;
+    return { width: this.width, circum: this.circum };
   },
 };
 
-hitungLuas.r = 7;
-hitungLuas.selectPi();
-const res = hitungLuas.hitungLuasKel();
+countWidthandCirc.r = 8;
+// countWidthandCirc.r = 7;
+const res = countWidthandCirc.countWidthCircum();
 
 console.log(res);
