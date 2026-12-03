@@ -82,4 +82,4 @@ const hitungLuas = {
 
 const pi = hitungLuas.selectPi(7);
 const res = hitungLuas.hitungLuasKel(pi);
-console.log(pi);
+console.log(res);
