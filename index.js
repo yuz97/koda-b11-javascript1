@@ -64,22 +64,24 @@ const hitungLuas = {
   pi: 0,
   luas: 0,
   keliling: 0,
-  selectPi: function (r) {
-    if (r % 7 === 0) {
+  selectPi: function () {
+    if (this.r % 7 == 0) {
       this.pi = 22 / 7;
     } else {
       this.pi = 3.14;
     }
     return this.pi;
   },
-  hitungLuasKel: function (r) {
-    this.pi = this.selectPi(r);
+  hitungLuasKel: function () {
+    hitungLuas.selectPi();
     this.luas = this.pi * this.r * this.r;
     this.keliling = 2 * this.pi * this.r;
-    return { luas: this.luas, keliling: this.keliling };
+    return { luas: this.luas, kel: this.keliling };
   },
 };
 
-const pi = hitungLuas.selectPi(7);
-const res = hitungLuas.hitungLuasKel(pi);
+hitungLuas.r = 7;
+hitungLuas.selectPi();
+const res = hitungLuas.hitungLuasKel();
+
 console.log(res);
