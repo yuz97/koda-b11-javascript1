@@ -34,7 +34,7 @@
 // console.log(luas, keliling);
 
 let pi = 0;
-let r = 7;
+let r = 8;
 function selectPi(r) {
   return r % 7 == 0 ? 22 / 7 : 3.14;
 }
@@ -47,4 +47,4 @@ function widthCircum(pi, r) {
 
 pi = selectPi(r);
 res = widthCircum(pi, r);
-console.log(res);
+console.log("luas: " + res.width, "lingkaran: " + res.circum);
