@@ -34,7 +34,7 @@
 // console.log(luas, keliling);
 
 let pi = 0;
-let r = 8;
+let r = 7;
 function selectPi(r) {
   return r % 7 == 0 ? 22 / 7 : 3.14;
 }
