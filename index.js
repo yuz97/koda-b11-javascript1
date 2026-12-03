@@ -33,17 +33,18 @@
 // const keliling = hitungKeliling(7);
 // console.log(luas, keliling);
 
-function hitungLuasKel(r) {
-  let pi = 0;
-  if (r % 7 == 0) {
-    pi = 22 / 7;
-  } else {
-    pi = 3.14;
-  }
-
-  const luas = pi * r * r;
-  const kel = 2 * pi * r;
-  return { luas, kel };
+let pi = 0;
+let r = 7;
+function selectPi(r) {
+  return r % 7 == 0 ? 22 / 7 : 3.14;
 }
 
-console.log(hitungLuasKel(7));
+function widthCircum(pi, r) {
+  let width = pi * r * r;
+  let circum = 2 * pi * r;
+  return { width, circum };
+}
+
+pi = selectPi(r);
+res = widthCircum(pi, r);
+console.log(res);
