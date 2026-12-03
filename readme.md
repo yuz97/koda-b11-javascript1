@@ -62,11 +62,11 @@ selectPi: function (r) {
 4. buat method baru utk hitung luas dan keliling
 
 ```javascript
-hitungLuasKel: function (r) {
-    this.pi = this.selectPi(r);
+hitungLuasKel: function () {
+    hitungLuas.selectPi();
     this.luas = this.pi * this.r * this.r;
     this.keliling = 2 * this.pi * this.r;
-    return { luas: this.luas, keliling: this.keliling };
+    return { luas: this.luas, kel: this.keliling };
   },
 
 ```
@@ -74,7 +74,9 @@ hitungLuasKel: function (r) {
 5. langkah utk menghitung luas dan keliling dengan memanggil method selectPi diisikan paramater didalamnya **hitungLuasKel** dengan mendefine kedalam **res** dan panggil **console.log(res)** buat memanggil
 
 ```javascript
-const pi = hitungLuas.selectPi(7);
-const res = hitungLuas.hitungLuasKel(pi);
+hitungLuas.r = 7;
+hitungLuas.selectPi();
+const res = hitungLuas.hitungLuasKel();
+
 console.log(res);
 ```
