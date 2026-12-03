@@ -81,3 +81,42 @@ const res = countWidthandCirc.countWidthCircum();
 
 console.log(res);
 ```
+
+## Callback
+
+1. Buat dahulu sebuah function dengan nama **countWidth** untuk menghitung luas
+
+```javascript
+function countWidth(pi, r) {
+  return pi * r * r;
+}
+```
+
+2. Buat function utk menghitung luas lingkaran **countCircum**
+
+```javascript
+function countCircum(pi, r) {
+  return 2 * pi * r;
+}
+```
+
+3. panggil function hitung luas dan keliling yang didalamnya ada callback dan memanggil perbandingan jika r modulus 7 sama dengan 0 gunakan 22/7 jika tidak gunakan 3.14
+
+```javascript
+function countWidthandCirc(r, callback) {
+  if (r % 7 == 0) {
+    pi = 22 / 7;
+  } else {
+    pi = 3.14;
+  }
+  console.log(callback(pi, r));
+}
+```
+
+4. panggil function yang mengandung callback **countWidthandCirc** dan isi callback digabung dengan function hitung luas dan keliling
+
+```javascript
+countWidthandCirc(8, countCircum); // 154
+countWidthandCirc(7, countWidth); // 44
+countWidthandCirc(7, countCircum); // 50.24
+```
