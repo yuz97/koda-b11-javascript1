@@ -59,51 +59,51 @@
 //membuat object dan method utk menghitung luas dan keliling lingkaran
 //jelaskan cara kerjanya didalam readme.md
 
-// const countWidthandCirc = {
-//   r: 0,
-//   pi: 0,
-//   width: 0,
-//   circum: 0,
-//   selectPi: function () {
-//     if (this.r % 7 == 0) {
-//       this.pi = 22 / 7;
-//     } else {
-//       this.pi = 3.14;
-//     }
-//     return this.pi;
-//   },
-//   countWidthCircum: function () {
-//     // countWidthandCirc.selectPi();
-//     this.selectPi();
-//     this.width = this.pi * this.r * this.r;
-//     this.circum = 2 * this.pi * this.r;
-//     return { width: this.width, circum: this.circum };
-//   },
-// };
+const countWidthandCirc = {
+  r: 0,
+  pi: 0,
+  width: 0,
+  circum: 0,
+  selectPi: function () {
+    if (this.r % 7 == 0) {
+      this.pi = 22 / 7;
+    } else {
+      this.pi = 3.14;
+    }
+    return this.pi;
+  },
+  countWidthCircum: function () {
+    // countWidthandCirc.selectPi();
+    this.selectPi();
+    this.width = this.pi * this.r * this.r;
+    this.circum = 2 * this.pi * this.r;
+    return { width: this.width, circum: this.circum };
+  },
+};
 
-// // countWidthandCirc.r = 8;
-// countWidthandCirc.r = 7;
-// const res = countWidthandCirc.countWidthCircum();
+// countWidthandCirc.r = 8;
+countWidthandCirc.r = 7;
+const res = countWidthandCirc.countWidthCircum();
 
 // console.log(res);
 
-function countWidthandCirc(r, callback) {
-  if (r % 7 == 0) {
-    pi = 22 / 7;
-  } else {
-    pi = 3.14;
-  }
-  console.log(callback(pi, r));
-}
+// function countWidthandCirc(r, callback) {
+//   if (r % 7 == 0) {
+//     pi = 22 / 7;
+//   } else {
+//     pi = 3.14;
+//   }
+//   console.log(callback(pi, r));
+// }
 
-function countWidth(pi, r) {
-  return pi * r * r;
-}
+// function countWidth(pi, r) {
+//   return pi * r * r;
+// }
 
-function countCircum(pi, r) {
-  return 2 * pi * r;
-}
+// function countCircum(pi, r) {
+//   return 2 * pi * r;
+// }
 
-countWidthandCirc(7, countWidth);
-countWidthandCirc(7, countCircum);
-countWidthandCirc(8, countCircum);
+// countWidthandCirc(7, countWidth);
+// countWidthandCirc(7, countCircum);
+// countWidthandCirc(8, countCircum);
